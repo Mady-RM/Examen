@@ -1,3 +1,6 @@
+body{
+    width: 100%;
+}
 *{
     margin: 0;
     padding: 0;
@@ -40,12 +43,66 @@ div{
 .ligne1 {
     border-bottom:5px solid red;
     height:20px;
-    padding:0 15px;
+    padding:0 20px;
 }
 p a img{
     margin-top: -50px;
+    padding:0 70px;
 }
 li:hover{
     cursor: pointer;
     border-bottom:5px solid red;
+}
+/* interface d'image */
+.inter{
+    width: 115%;
+    height: 700px;
+    margin-top: 125px;
+    background-color: rgb(226, 216, 203);
+    position: relative;
+}
+.inter a img{
+    position: relative;
+    right: 660px;
+    top:-125px;
+}
+a img:hover{
+    position: relative;
+    top: -120px;
+    transition:1s;
+}
+.texte{
+    position: relative;
+    right: -500px;
+    top: 300px;
+}
+.texte a p{
+    font-size: small;
+    font-family:'Times New Roman', Times, serif;
+    background-color: red;
+    width: 410px;
+    padding:10px 5px;
+    color: white;
+    text-align: center;
+}
+.texte a{
+    text-decoration:none;
+}
+.couleur:hover{
+    background-color: rgb(255, 183, 0);
+    transition: 1s;
+}
+.grand{
+    font-size: 400%;
+}
+.petit{
+    color: gray;
+    padding:10px 0;
+}
+.photo img{
+    position: absolute;
+    right: -215px;
+    top: -166px;
+    width:680px;
+    height:700px;
 }
